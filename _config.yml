@@ -7,8 +7,8 @@
 
 # Site Settings
 title                    : "Xu Dong"
-description              : "P.h.D candidate"
-repository               : "Xu Dong/acad-homepage.github.io"
+description              : "Ph.D. Candidate in Communication"
+repository               : "dx9824/XuDong.github.io"
 baseurl: "/XuDong.github.io"
 url: "https://dx9824.github.io"
 #google_scholar_stats_use_cdn : true

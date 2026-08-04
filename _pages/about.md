@@ -2,7 +2,7 @@
 permalink: /
 title: "dongxu98"
 excerpt: ""
-author_profile: true
+author_profile: false
 redirect_from: 
   - /about/
   - /about.html
@@ -17,9 +17,36 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
+<section class="hero-tech">
+  <div class="hero-tech__copy">
+    <div class="hero-tech__status"><span></span> Communication · AI · Digital Governance</div>
+    <p class="hero-tech__eyebrow">RESEARCHER / PHD CANDIDATE</p>
+    <h1>Xu Dong<span class="hero-tech__cursor">_</span></h1>
+    <p class="hero-tech__lead">Exploring how AI, digital media, and social platforms reshape public trust, risk perception, and organizational response.</p>
+    <div class="hero-tech__actions">
+      <a class="tech-button tech-button--primary" href="#publications">Explore research <span>↗</span></a>
+      <a class="tech-button" href="mailto:dongxu98@ruc.edu.cn">Contact me</a>
+      <a class="tech-button" href="https://easylink.cc/mruhls">Download CV</a>
+    </div>
+    <div class="hero-tech__metrics">
+      <div><strong>16</strong><span>CSSCI & SSCI articles</span></div>
+      <div><strong>02</strong><span>ICA paper awards</span></div>
+      <div><strong>04</strong><span>Research themes</span></div>
+    </div>
+  </div>
+  <div class="hero-tech__visual">
+    <div class="portrait-orbit portrait-orbit--outer"></div>
+    <div class="portrait-orbit portrait-orbit--inner"></div>
+    <div class="portrait-frame"><img src="images/android-chrome-512x512.png" alt="Xu Dong"></div>
+    <span class="signal signal--one">AI</span>
+    <span class="signal signal--two">HCI</span>
+    <span class="signal signal--three">TRUST</span>
+  </div>
+</section>
 
-# 🧍‍♂️ Biography
-I received a B.A. degree in Journalism from Shandong University, Jinan, China, in 2020 and a  M.A. degree in Journalism and Communication from Xiamen Univerisity, Xiamen, China, in 2023. I am currently working toward an PhD. degree in Communication at the School of Journalism and Communication, Renmin University of China, Beijing, China. 
+
+# Biography
+I received a B.A. degree in Journalism from Shandong University, Jinan, China, in 2020 and an M.A. degree in Journalism and Communication from Xiamen University, Xiamen, China, in 2023. I am currently working toward a Ph.D. in Communication at the School of Journalism and Communication, Renmin University of China, Beijing, China.
 
 My research focuses on technology-mediated communication and digital governance, particularly how AI, digital media, and social platforms shape public perception, trust, and organizational responses in risk and crisis contexts.
 
@@ -31,16 +58,16 @@ My research interests include
 
 As the first or corresponding author on 11 CSSCI papers and 5 SSCI articles, I have published my works. Details are provided below.
 
-In my spare time, I read, take photograph, work out and watch movies.
+In my spare time, I read, take photographs, work out, and watch movies.
 
-# 📖 Educations
+# Education
 <span id="educations"></span>
 - *2025.08 - 2026.07*, <a href="https://www.nus.edu.sg/"><img class="png"  src="images/nus logo.png" width="30pt"></a> Department of Communication and New Media, National University of Singapore, Singapore.
 - *2023.09 - now*, <a href="https://www.ruc.edu.cn/"><img class="png" src="images/ruclogo1.png" width="25pt"></a> School of Journalism and Communication, Renmin University of China, Beijing, China.
 - *2020.09 - 2023.06*, <a href="https://www.xmu.edu.cn/"><img class="jpg" src="images/xmu_logo.jpg" width="25pt"></a> School of Journalism and Communication, Xiamen University, Xiamen, Fujian Province, China.
 - *2016.09 - 2020.06*, <a href="https://www.sdu.edu.cn/"><img class="jpg" src="images/sdu.jpeg" width="25pt"></a> School of Journalism and Communication, Shandong University, Jinan, Shandong Province, China. 
 
-# 🔥 News
+# News
 - *2026.01*: &nbsp;🎉🎉 I won the promising student paper in IS division in 2026ICA. (Award)
 - *2025.08*: &nbsp;🎉🎉 A paper is published by International Journal of Human-Computer Interaction. (SSCI Q1)
 - *2025.08*: &nbsp;🎉🎉 A paper is published by Chinese Journal of Communication. (SSCI Q2)
@@ -49,7 +76,8 @@ In my spare time, I read, take photograph, work out and watch movies.
 - *2025.02*: &nbsp;🎉🎉 A paper is published by Cyberpsychology, Behavior, and Social Networking. (SSCI Q1)
 - *2024.11*: &nbsp;🎉🎉 A paper is published by Online Information Review. (SSCI Q1)
 
-# 📝 Publications
+# Publications
+<span id="publications"></span>
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">AI actors</div><img src='images/frame.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -241,7 +269,7 @@ He Gong, Danfeng Ma, **Xu Dong** * (2024)
 </div>
 
 
-# 💻 Projects and Funding
+# Projects and Funding
 - *2025.06 -*, "Project of Sichuan Network Culture Research Center" (PI)
 - *2024.06 -2025.06*, "Project of Social Governance Innovation Research Center of Sichuan Philosophy and Social Sciences Key Research Base" (PI)
 - *2024.12 -*, "The Outstanding Innovative Talents Cultivation Funded Programs of Renmin University of China" (PI)
@@ -250,7 +278,7 @@ He Gong, Danfeng Ma, **Xu Dong** * (2024)
 - *2023.09 -2025.04*,  "National Social Science Foundation of China General Program" (RA)
 - *2023.09 -*, "Journalism and Marxism Research Center, Renmin University of China"(RA)
 
-# 🎖 Honors and Awards
+# Honors and Awards
 <span id="honors"></span>
 ### Paper awards
 - *2026.06* Promising Student Paper, IS division，76th ICA .
@@ -270,7 +298,7 @@ He Gong, Danfeng Ma, **Xu Dong** * (2024)
 - *2020.06* Outstanding graduates, Shandong Univerisity.
 - *2018.10* Merit student, Shandong Univerisity.
 
-# 📚 Service to Discipline
+# Academic Service
 ### Ad-hoc Journal Reviewer
 Online Information Review, Humanities and Social Sciences Communications, Chinese Journal of Communication
 
@@ -279,4 +307,3 @@ The Annual International Communication Association (ICA) Conference, Association
 
 ### Editorial Board
 Chinese Journal of Journalism and Communication (CSSCI,2023-)
-

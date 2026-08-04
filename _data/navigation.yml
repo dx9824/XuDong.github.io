@@ -1,22 +1,22 @@
 # main links links
 main:
-  - title: "About Me"
-    url: "/XuDong.github.io/#-biography"
+  - title: "About"
+    url: "/XuDong.github.io/#biography"
 
   - title: "News"
-    url: "/XuDong.github.io/#-news"
+    url: "/XuDong.github.io/#news"
 
   - title: "Publications"
-    url: "/XuDong.github.io/#-publications"
+    url: "/XuDong.github.io/#publications"
 
-  - title: "Honors and Awards"
-    url: "/XuDong.github.io/#-honors-and-awards"
+  - title: "Awards"
+    url: "/XuDong.github.io/#honors-and-awards"
 
-  - title: "Educations"
-    url: "/XuDong.github.io/#-educations"
+  - title: "Education"
+    url: "/XuDong.github.io/#education"
 
-  - title: "Projects and Funding"
-    url: "/XuDong.github.io/#-projects-and-funding"
+  - title: "Projects"
+    url: "/XuDong.github.io/#projects-and-funding"
 
   - title: "CV"
     url: "https://easylink.cc/mruhls"
