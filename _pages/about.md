@@ -29,7 +29,7 @@ redirect_from:
       <a class="tech-button" href="https://easylink.cc/mruhls">Download CV</a>
     </div>
     <div class="hero-tech__metrics">
-      <div><strong>16</strong><span>CSSCI & SSCI articles</span></div>
+      <div><strong>17</strong><span>CSSCI & SSCI articles</span></div>
       <div><strong>02</strong><span>ICA paper awards</span></div>
       <div><strong>04</strong><span>Research themes</span></div>
     </div>
@@ -56,7 +56,7 @@ My research interests include
 - Digital governance and crisis communication
 - Media psychology and public trust in risk contexts
 
-As the first or corresponding author on 11 CSSCI papers and 5 SSCI articles, I have published my works. Details are provided below.
+As the first or corresponding author on 12 CSSCI papers and 5 SSCI articles, I have published my works. Details are provided below.
 
 In my spare time, I read, take photographs, work out, and watch movies.
 
@@ -68,7 +68,7 @@ In my spare time, I read, take photographs, work out, and watch movies.
 - *2016.09 - 2020.06*, <a href="https://www.sdu.edu.cn/"><img class="jpg" src="images/sdu.jpeg" width="25pt"></a> School of Journalism and Communication, Shandong University, Jinan, Shandong Province, China. 
 
 # News
-- *2026.01*: &nbsp;🎉🎉 I won the promising student paper in IS division in 2026ICA. (Award)
+- *2026.06*: &nbsp;🎉🎉 I won the promising student paper in IS division in 2026ICA. (Award)
 - *2025.08*: &nbsp;🎉🎉 A paper is published by International Journal of Human-Computer Interaction. (SSCI Q1)
 - *2025.08*: &nbsp;🎉🎉 A paper is published by Chinese Journal of Communication. (SSCI Q2)
 - *2025.05*: &nbsp;🎉🎉 A paper is published by International Journal of Public Opinion Research. (SSCI Q2) 
