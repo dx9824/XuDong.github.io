@@ -267,10 +267,10 @@ body:before {
 
 :root[data-theme="light"] .paper-box .paper-box-text,
 :root[data-theme="light"] .paper-box .paper-box-text p,
-:root[data-theme="light"] .paper-box .paper-box-text li { color:#294159 !important; }
+:root[data-theme="light"] .paper-box .paper-box-text li { color:#dcecff !important; }
 :root[data-theme="light"] .paper-box .paper-box-text strong,
-:root[data-theme="light"] .paper-box .paper-box-text a { color:#087ea4 !important; }
-:root[data-theme="light"] .paper-box .paper-box-text em { color:#10243a !important; }
+:root[data-theme="light"] .paper-box .paper-box-text a { color:#7eeaff !important; }
+:root[data-theme="light"] .paper-box .paper-box-text em { color:#ffffff !important; }
 .badge { z-index:1; max-width:calc(100% - .5rem); margin:.45rem 0 0 -.4rem; padding:.26rem .48rem; color:#05101c; font:700 .58rem/1.35 monospace; letter-spacing:.02em; background:linear-gradient(90deg,var(--tech-cyan),#8ba5ff); border-radius:0 .2rem .2rem 0; }
 
 .page__content > ul { padding: 1.1rem 1.2rem 1.1rem 2.5rem; border: 1px solid var(--tech-line); border-radius: .65rem; background: rgba(12,25,45,.52); }
