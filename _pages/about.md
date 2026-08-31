@@ -68,6 +68,7 @@ In my spare time, I read, take photographs, work out, and watch movies.
 - *2016.09 - 2020.06*, <a href="https://www.sdu.edu.cn/"><img class="jpg" src="images/sdu.jpeg" width="25pt"></a> School of Journalism and Communication, Shandong University, Jinan, Shandong Province, China. 
 
 # News
+- *2026.08*: &nbsp;🎉🎉 A paper is published by International Journal of Human-Computer Interaction. (SSCI Q1)
 - *2026.06*: &nbsp;🎉🎉 I won the promising student paper in IS division in 2026ICA. (Award)
 - *2025.08*: &nbsp;🎉🎉 A paper is published by International Journal of Human-Computer Interaction. (SSCI Q1)
 - *2025.08*: &nbsp;🎉🎉 A paper is published by Chinese Journal of Communication. (SSCI Q2)
@@ -78,6 +79,17 @@ In my spare time, I read, take photographs, work out, and watch movies.
 
 # Publications
 <span id="publications"></span>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Community Notes</div><img src='images/CN.jpg' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**Xu Dong**, Mingfei Sun,  (2026)
+[[HTML]](https://doi.org/10.1080/10447318.2026.2721896) (JCR:Q1; IF4.9)
+
+[**SSCI**] - **Dong, X.**, Sun, M.(2026).When Platform Format Compensates for Source Cues: The Effects of Community Notes on Misinformation Correction on Weibo. *International Journal of Human-Computer Interaction*.
+</div>
+</div>
+
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">AI actors</div><img src='images/frame.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
