@@ -29,9 +29,9 @@ redirect_from:
       <a class="tech-button" href="https://easylink.cc/mruhls">Download CV</a>
     </div>
     <div class="hero-tech__metrics">
-      <div><strong>17</strong><span>CSSCI & SSCI articles</span></div>
+      <div><strong>23</strong><span>CSSCI & SSCI articles</span></div>
       <div><strong>02</strong><span>ICA paper awards</span></div>
-      <div><strong>04</strong><span>Research themes</span></div>
+      <div><strong>03</strong><span>Research themes</span></div>
     </div>
   </div>
   <div class="hero-tech__visual">
@@ -90,13 +90,24 @@ In my spare time, I read, take photographs, work out, and watch movies.
 </div>
 
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Citation</div><img src='images/Citation.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**Xu Dong**, Xinlu He,  (2026)
+[[HTML]](https://doi.org/10.1177/01655515261478905) (JCR:Q2; IF2.9)
+
+[**SSCI**] - **Dong, X.**, He, X.(2026).Hard to Read, Easy to Cite? How National Distance Shapes Citation Patterns in Communication Scholarship. *Journal of Information Science*.
+</div>
+</div>
+
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">AI actors</div><img src='images/frame.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-**Xu Dong**, Huifeng Zhang,  (2025)
+**Xu Dong**, Huifeng Zhang,  (2026)
 [[HTML]](https://doi.org/10.1080/10447318.2025.2555705) (JCR:Q1; IF4.9)
 
-[**SSCI**] - **Dong, X.**, Zhang, H.(2025).Can AI Replace Actors? Research on the Label Effect of Movie Actors on Audience Watching Intentions and Transportation. *International Journal of Human-Computer Interaction*.
+[**SSCI**] - **Dong, X.**, Zhang, H.(2026).Can AI Replace Actors? Research on the Label Effect of Movie Actors on Audience Watching Intentions and Transportation. *International Journal of Human-Computer Interaction*.
 </div>
 </div>
 
