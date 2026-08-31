@@ -312,7 +312,7 @@ He Gong, Danfeng Ma, **Xu Dong** * (2024)
 
 # Academic Service
 ### Ad-hoc Journal Reviewer
-Online Information Review, Humanities and Social Sciences Communications, Chinese Journal of Communication
+Online Information Review, Internet Research, BMC Psychology, Humanities and Social Sciences Communications, Chinese Journal of Communication, 
 
 ### Ad-hoc Conference Reviewer
 The Annual International Communication Association (ICA) Conference, Association for Education in Journalism and Mass Communication(AEJMC)
