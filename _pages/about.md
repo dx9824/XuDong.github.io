@@ -79,7 +79,7 @@ In my spare time, I read, take photographs, work out, and watch movies.
 
 # Publications
 <span id="publications"></span>
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Community Notes</div><img src='images/CN.jpg' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Community Notes</div><img src='images/CN.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **Xu Dong**, Mingfei Sun,  (2026)
