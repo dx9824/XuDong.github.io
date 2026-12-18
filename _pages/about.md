@@ -161,10 +161,10 @@ Mingfei Sun, **Xu Dong*** (2024)
 <div class='paper-box-text' markdown="1">
 
 **Xu Dong**, Mingfei Sun (2026)
-[[HTML]](https://doi.org/10.20050/j.cnki.xwdx.2024.10.009) (IF:6.5)
+[[HTML]](https://xwxz.cbpt.cnki.net/portal/journal/portal/client/paper/5477d302e8c2b7afb076f9ae0dea651f) (IF:6.5)
 
-[**CSSCI**] **董旭**，孙铭菲（2026）。用户辟谣何时有效？基于在线实验的信源可信边界条件研究。《新闻与写作》，（3），64-75。
--	**Dong, X.**, Sun, M. (2026). When Does User-Initiated Rumor Refutation Become Effective? A Study on the Boundary Conditions of Source Credibility Based on Online Experiments. *Journalism and Writing*，（3），64-75.
+[**CSSCI**] **董旭**，孙铭菲（2026）。用户辟谣何时有效？基于在线实验的信源可信边界条件研究。《新闻与写作》，（3），65-76。
+-	**Dong, X.**, Sun, M. (2026). When Does User-Initiated Rumor Refutation Become Effective? A Study on the Boundary Conditions of Source Credibility Based on Online Experiments. *Journalism and Writing*，（3），65-76.
 </div>
 </div>
 
@@ -210,7 +210,7 @@ Xinlu He，**Xu Dong***,  (2025)
 <div class='paper-box-text' markdown="1">
 
 **Xu Dong**, Yilin Luo (2025)
-[[HTML]](https://doi.org/10.20050/j.cnki.xwdx.2024.10.009) (IF:8.6)
+[[HTML]](https://kxxyj.magtechjournal.com/kxxyj/CN/abstract/abstract24183.shtml) (IF:8.6)
 
 [**CSSCI**] **董旭**，罗逸琳（2025）。城乡差异与媒体使用对科研机构信任的影响研究。《科学学研究》，（3），642-650+670。
 -	**Dong, X.**, Luo, Y. (2025). Research on the impact of urban-rural gap and media use on trust in scientific research institutions. *Studies in Science of Science*，（3），642-650+670.
