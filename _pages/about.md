@@ -37,7 +37,7 @@ redirect_from:
   <div class="hero-tech__visual">
     <div class="portrait-orbit portrait-orbit--outer"></div>
     <div class="portrait-orbit portrait-orbit--inner"></div>
-    <div class="portrait-frame"><img src="images/android-chrome-512x512.png" alt="Xu Dong"></div>
+    <div class="portrait-frame"><img src="images/%E8%81%8C%E4%B8%9A%E7%85%A71.png" alt="Xu Dong"></div>
     <span class="signal signal--one">AI</span>
     <span class="signal signal--two">HCI</span>
     <span class="signal signal--three">TRUST</span>
